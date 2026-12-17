@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ErrorMate - Multi-language code analyzer">
+    <title>ErrorMate | Code Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="#" class="brand">
+        <span class="brand-mark">&lt;/&gt;</span>
+        ErrorMate
+    </a>
+    <span class="top-label">MULTI-LANGUAGE CODE ANALYZER</span>
+</header>
+
+<main class="page-wrap">
+
+    <section class="hero">
+        <div class="eyebrow">
+            <span class="status-dot"></span>
+            SIMPLE • PRIVATE • BROWSER-BASED
+        </div>
+
+        <h1>Find errors. <span>Learn faster.</span></h1>
+
+        <p>
+            Paste your code, analyze it, and understand what needs to be fixed.
+        </p>
+    </section>
+
+    <section class="analyzer-card">
+
+        <div class="card-heading">
+            <div>
+                <p class="section-kicker">CODE WORKSPACE</p>
+                <h2>Code Analyzer</h2>
+            </div>
+
+            <span class="local-badge">
+                ● Runs locally in your browser
+            </span>
+        </div>
+
+        <div class="toolbar">
+
+            <label for="language">Programming language</label>
+
+            <select id="language">
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+
+            <input
+                type="file"
+                id="fileInput"
+                accept=".java"
+                hidden
+            >
+
+            <button id="uploadBtn" class="button button-outline" type="button">
+                ↑ Upload Code File
+            </button>
+
+            <span id="fileName" class="file-name">
+                Accepted: .java
+            </span>
+
+        </div>
+
+        <div class="editor-label-row">
+            <label for="codeInput">Your code</label>
+            <span id="editorLanguage">JAVA • EDITABLE</span>
+        </div>
+
+        <div class="editor-shell">
+
+            <pre id="lineNumbers" class="line-numbers">1</pre>
+
+            <textarea
+                id="codeInput"
+                spellcheck="false"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
+                placeholder="// Paste or type your code here..."
+            ></textarea>
+
+        </div>
+
+        <div class="editor-footer">
+            <span id="lineCount">0 lines</span>
+            <span>Tip: Use Tab for indentation.</span>
+        </div>
+
+        <div class="actions">
+
+            <div class="secondary-actions">
+
+                <button id="sampleBtn" class="button button-light" type="button">
+                    ↳ Load Sample
+                </button>
+
+                <button id="clearBtn" class="button button-light" type="button">
+                    Clear Code
+                </button>
+
+            </div>
+
+            <button id="analyzeBtn" class="button button-primary" type="button">
+                ⌕ Analyze Code
+            </button>
+
+        </div>
+
+        <p id="inputNotice" class="notice" role="status"></p>
+
+    </section>
+
+    <section id="resultsSection" class="results-card" hidden>
+
+        <div class="results-heading">
+            <div>
+                <p class="section-kicker">ANALYSIS REPORT</p>
+                <h2>Analysis Results</h2>
+            </div>
+
+            <span id="resultSummary" class="result-summary"></span>
+        </div>
+
+        <div id="resultsContent"></div>
+
+        <div class="reviewed-block">
+
+            <div class="reviewed-title">
+                <strong>Code reviewed by analyzer</strong>
+                <span id="reviewedLines"></span>
+            </div>
+
+            <pre id="reviewedCode"></pre>
+
+        </div>
+
+        <p class="limitation">
+            Important: ErrorMate uses basic rule-based checks in your browser.
+            It is not a compiler or interpreter and cannot detect every syntax,
+            semantic, dependency or runtime error. A clean report does not
+            guarantee that your program will run successfully.
+        </p>
+
+    </section>
+
+    <section class="info-strip">
+
+        <div class="info-icon">🔒</div>
+
+        <div>
+            <strong>Your code stays on your device</strong>
+            <p>
+                Files are read and analyzed locally in your browser.
+                Your code is not uploaded to a server.
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    © 2026 ErrorMate · Multi-language code analysis demonstration
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
